@@ -8,7 +8,7 @@
   "type": "module",
   "main": "build/index.js",
   "bin": { "maximo-mas-mcp-server": "build/index.js" },
-  "files": ["build", "README.md", "LICENSE"],
+  "files": ["build", "README.md", "LICENSE", "docs"],
   "repository": {
     "type": "git",
     "url": "git+https://github.com/Ravi-Kumar-Rajapudi/maximo-mas-mcp-server.git"
