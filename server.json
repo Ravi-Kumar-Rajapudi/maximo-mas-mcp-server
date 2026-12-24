@@ -1,0 +1,24 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.Ravi-Kumar-Rajapudi/maximo-mas-mcp-server",
+  "title": "Maximo (MAS) MCP Server",
+  "description": "MCP server for IBM Maximo Application Suite: work orders, assets, service requests, inventory.",
+  "repository": {
+    "url": "https://github.com/Ravi-Kumar-Rajapudi/maximo-mas-mcp-server",
+    "source": "github"
+  },
+  "version": "1.1.0",
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "maximo-mas-mcp-server",
+      "version": "1.1.0",
+      "transport": { "type": "stdio" },
+      "environmentVariables": [
+        { "name": "MAXIMO_URL", "description": "MAS Manage base URL, e.g. https://main.manage.example.com", "isRequired": true },
+        { "name": "MAXIMO_API_KEY", "description": "Maximo API key", "isRequired": true, "isSecret": true },
+        { "name": "MAXIMO_ALLOW_WRITES", "description": "Set to true to enable create/update tools (default false)", "isRequired": false }
+      ]
+    }
+  ]
+}

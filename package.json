@@ -1,0 +1,33 @@
+{
+  "name": "maximo-mas-mcp-server",
+  "version": "1.1.0",
+  "mcpName": "io.github.Ravi-Kumar-Rajapudi/maximo-mas-mcp-server",
+  "description": "MCP server for IBM Maximo Application Suite (MAS): work orders, assets, service requests, inventory.",
+  "author": "Ravi Kumar Rajapudi",
+  "license": "MIT",
+  "type": "module",
+  "main": "build/index.js",
+  "bin": { "maximo-mas-mcp-server": "build/index.js" },
+  "files": ["build", "README.md", "LICENSE"],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Ravi-Kumar-Rajapudi/maximo-mas-mcp-server.git"
+  },
+  "homepage": "https://github.com/Ravi-Kumar-Rajapudi/maximo-mas-mcp-server#readme",
+  "bugs": { "url": "https://github.com/Ravi-Kumar-Rajapudi/maximo-mas-mcp-server/issues" },
+  "keywords": ["mcp", "model-context-protocol", "maximo", "ibm", "mas", "eam", "maintenance"],
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "build": "tsc && chmod +x build/index.js",
+    "prepublishOnly": "npm run build",
+    "start": "node build/index.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.0",
+    "zod": "^3.23.8"
+  },
+  "devDependencies": {
+    "@types/node": "^20.14.0",
+    "typescript": "^5.5.0"
+  }
+}
